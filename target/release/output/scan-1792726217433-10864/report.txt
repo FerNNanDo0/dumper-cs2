@@ -1,0 +1,61 @@
+OMTRIX DUMPER - SOMENTE LEITURA
+Build: Some(14192)
+Encontrados: 28/28
+Nao aprovado para importacao automatica.
+
+client.dll / dwEntityList = 0x271C8B8 [duas_assinaturas_RIP]
+  Encontrado; requer verificacao funcional no consumidor.
+client.dll / dwGameEntitySystem_highestEntityIndex = 0x2120 [imediato]
+  Encontrado; requer verificacao funcional no consumidor.
+client.dll / dwLocalPlayerController = 0x253EEF8 [RIP]
+  Encontrado; requer verificacao funcional no consumidor.
+client.dll / dwLocalPlayerPawn = 0x25676D8 [RIP_mais_imediato]
+  Encontrado; requer verificacao funcional no consumidor.
+client.dll / dwViewMatrix = 0x256CFE0 [RIP]
+  Encontrado; requer verificacao funcional no consumidor.
+client.dll / dwSensitivity = 0x25649D8 [RIP_mais_8]
+  Encontrado; requer verificacao funcional no consumidor.
+client.dll / dwSensitivity_sensitivity = 0x58 [layout_cvar_referencia]
+  Layout 0x58 da referencia a2x, nao descoberto por schema; amostra float32=3.38. Leitura plausivel nao prova identidade semantica; requer validacao funcional.
+engine2.dll / dwBuildNumber = 0x6BA02C [RIP]
+  Encontrado; requer verificacao funcional no consumidor.
+client.dll / m_iHealth = 0x34C [schema]
+  C_BaseEntity::m_iHealth. Encontrado; requer verificacao funcional no consumidor.
+client.dll / m_iTeamNum = 0x3E7 [schema]
+  C_BaseEntity::m_iTeamNum. Encontrado; requer verificacao funcional no consumidor.
+client.dll / m_pGameSceneNode = 0x330 [schema]
+  C_BaseEntity::m_pGameSceneNode. Encontrado; requer verificacao funcional no consumidor.
+client.dll / m_vOldOrigin = 0x14A4 [schema]
+  C_BasePlayerPawn::m_vOldOrigin. Encontrado; requer verificacao funcional no consumidor.
+client.dll / m_hController = 0x14BC [schema]
+  C_BasePlayerPawn::m_hController. Encontrado; requer verificacao funcional no consumidor.
+client.dll / m_hPlayerPawn = 0x92C [schema]
+  CCSPlayerController::m_hPlayerPawn. Encontrado; requer verificacao funcional no consumidor.
+client.dll / m_hPawnBase = 0x6BC [schema]
+  CBasePlayerController::m_hPawn. Encontrado; requer verificacao funcional no consumidor.
+client.dll / m_iszPlayerName = 0x6FC [schema]
+  CBasePlayerController::m_iszPlayerName. Encontrado; requer verificacao funcional no consumidor.
+client.dll / m_modelState = 0x140 [schema]
+  CSkeletonInstance::m_modelState. Encontrado; requer verificacao funcional no consumidor.
+client.dll / m_iShotsFired = 0x1EB8 [schema]
+  C_CSPlayerPawn::m_iShotsFired. Encontrado; requer verificacao funcional no consumidor.
+client.dll / m_pAimPunchServices = 0x1598 [schema]
+  C_CSPlayerPawn::m_pAimPunchServices. Encontrado; requer verificacao funcional no consumidor.
+client.dll / m_predictableBaseTick = 0x48 [schema]
+  CCSPlayer_AimPunchServices::m_predictableBaseTick. Encontrado; requer verificacao funcional no consumidor.
+client.dll / m_predictableBaseTickInterpAmount = 0x4C [schema]
+  CCSPlayer_AimPunchServices::m_predictableBaseTickInterpAmount. Encontrado; requer verificacao funcional no consumidor.
+client.dll / m_predictableBaseAngle = 0x50 [schema]
+  CCSPlayer_AimPunchServices::m_predictableBaseAngle. Encontrado; requer verificacao funcional no consumidor.
+client.dll / m_predictableBaseAngleVel = 0x5C [schema]
+  CCSPlayer_AimPunchServices::m_predictableBaseAngleVel. Encontrado; requer verificacao funcional no consumidor.
+client.dll / m_unpredictableBaseTick = 0xA0 [schema]
+  CCSPlayer_AimPunchServices::m_unpredictableBaseTick. Encontrado; requer verificacao funcional no consumidor.
+client.dll / m_unpredictableBaseAngle = 0xA4 [schema]
+  CCSPlayer_AimPunchServices::m_unpredictableBaseAngle. Encontrado; requer verificacao funcional no consumidor.
+client.dll / m_flMouseSensitivity = 0x14A0 [schema]
+  C_BasePlayerPawn::m_flMouseSensitivity. Encontrado; requer verificacao funcional no consumidor.
+client.dll / m_flFOVSensitivityAdjust = 0x149C [schema]
+  C_BasePlayerPawn::m_flFOVSensitivityAdjust. Encontrado; requer verificacao funcional no consumidor.
+client.dll / m_boneArray = 0x80 [heuristica_multiplas_poses]
+  Candidato unico em 8 jogadores, 3 instantes e movimento observado. Perfil CTransform32; requer confirmacao no jogo.

@@ -1,0 +1,1 @@
+C:\Users\Fernando\source\repos\omtrix-dumper-offsets-cs\target\release\omtrix-dumper.exe: C:\Users\Fernando\source\repos\omtrix-dumper-offsets-cs\src\bones.rs C:\Users\Fernando\source\repos\omtrix-dumper-offsets-cs\src\discover.rs C:\Users\Fernando\source\repos\omtrix-dumper-offsets-cs\src\main.rs C:\Users\Fernando\source\repos\omtrix-dumper-offsets-cs\src\memory.rs
